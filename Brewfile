@@ -1,6 +1,7 @@
 tap "felixkratz/formulae", "https://github.com/FelixKratz/homebrew-formulae", trusted: true
 tap "nikitabobko/tap", trusted: true
 tap "samtay/tui", trusted: true
+tap "frankea/whisky"
 # Automatic configure script builder
 brew "autoconf"
 # Generate compilation database for clang tooling
@@ -69,6 +70,8 @@ brew "lua"
 brew "lua-language-server"
 # Utility for directing compilation
 brew "make"
+# Arcade machine emulator
+brew "mame"
 # Incremental parsing library
 brew "tree-sitter"
 # Ambitious Vim-fork focused on extensibility and agility
@@ -91,6 +94,8 @@ brew "python@3.13"
 brew "ripgrep"
 # Install various Ruby versions and implementations
 brew "ruby-build"
+# Sampling CPU profiler
+brew "samply"
 # Library for loading images as SDL surfaces and textures
 brew "sdl2_image"
 # Sample multi-channel audio mixer library
@@ -127,6 +132,8 @@ cask "font-jetbrains-mono-nerd-font"
 cask "gzdoom"
 # Neovim Client
 cask "neovide-app"
+# Windows application compatibility on macOS
+cask "frankea/whisky/whisky", trusted: true
 npm "@openai/codex"
 npm "@tailwindcss/language-server"
 npm "emmet-ls"
